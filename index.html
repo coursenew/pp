@@ -22,6 +22,7 @@
             --text-light: #f1f5f9;
             --text-muted: #94a3b8;
             --border-color: #1e293b;
+            --bkash-pink: #e2136e;
         }
         body {
             background: var(--bg-primary);
@@ -29,7 +30,6 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
             padding-bottom: 80px;
         }
-        /* header */
         header {
             background: rgba(11, 15, 26, 0.92);
             backdrop-filter: blur(12px);
@@ -107,7 +107,6 @@
             color: var(--text-muted);
             font-size: 14px;
         }
-        /* hero */
         .hero {
             max-width: 1300px;
             margin: 30px auto 20px;
@@ -148,7 +147,6 @@
             margin: 10px 0 18px;
             font-size: 15px;
         }
-        /* 🔥 BADGE + PRICE HIGHLIGHT */
         .badge-group {
             display: flex;
             flex-wrap: wrap;
@@ -211,7 +209,6 @@
             transform: translateY(-3px);
             box-shadow: 0 10px 32px rgba(99, 102, 241, 0.45);
         }
-        /* full access notice */
         .full-access-notice {
             display: inline-flex;
             align-items: center;
@@ -228,7 +225,6 @@
         .full-access-notice i {
             color: #22d3a7;
         }
-        /* section header */
         .section-head {
             max-width: 1300px;
             margin: 0 auto 18px;
@@ -257,7 +253,6 @@
             font-size: 13px;
             color: var(--text-muted);
         }
-        /* grid */
         .grid {
             max-width: 1300px;
             margin: 0 auto;
@@ -266,7 +261,6 @@
             grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             gap: 24px;
         }
-        /* card */
         .card {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -360,7 +354,6 @@
             color: #7dd3fc;
             background: rgba(56, 189, 248, 0.1);
         }
-        /* card access badge */
         .card-access-badge {
             background: rgba(34, 211, 167, 0.12);
             color: var(--accent);
@@ -375,7 +368,7 @@
             margin-top: 6px;
             width: fit-content;
         }
-        /* modal */
+        /* MODAL */
         .modal-overlay {
             position: fixed;
             top: 0;
@@ -398,7 +391,7 @@
             border: 1px solid var(--border-color);
             border-radius: 24px;
             padding: 32px;
-            max-width: 440px;
+            max-width: 460px;
             width: 100%;
             position: relative;
             box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
@@ -503,7 +496,98 @@
             background: #1cc998;
             transform: scale(1.01);
         }
-        /* support float */
+
+        /* ===== Bkash Send Money Section ===== */
+        .bkash-box {
+            background: #0f1422;
+            border-radius: 16px;
+            padding: 16px 18px 14px;
+            margin-bottom: 18px;
+            border: 1px solid rgba(226, 19, 110, 0.2);
+        }
+        .bkash-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .bkash-logo {
+            background: #e2136e;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #fff;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+        .bkash-header-text {
+            font-weight: 700;
+            font-size: 15px;
+            color: #fff;
+        }
+        .bkash-header-text small {
+            display: block;
+            font-weight: 400;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        .bkash-number-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            padding: 10px 14px;
+            border: 1px solid rgba(226, 19, 110, 0.15);
+        }
+        .bkash-number-row .number {
+            font-size: 18px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 1px;
+            font-family: 'Courier New', monospace;
+        }
+        .bkash-number-row .copy-btn {
+            background: rgba(226, 19, 110, 0.15);
+            border: 1px solid rgba(226, 19, 110, 0.25);
+            color: #fff;
+            padding: 5px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .bkash-number-row .copy-btn:hover {
+            background: rgba(226, 19, 110, 0.35);
+        }
+        .bkash-number-row .copy-btn.copied {
+            background: #22d3a7;
+            border-color: #22d3a7;
+            color: #0b0f1a;
+        }
+        .bkash-amount {
+            display: flex;
+            justify-content: space-between;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 8px;
+            padding: 6px 14px;
+            margin-top: 8px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .bkash-amount .amt {
+            color: #fbbf24;
+            font-weight: 700;
+        }
+
         .support-float {
             position: fixed;
             bottom: 28px;
@@ -567,7 +651,6 @@
             color: #60a5fa;
         }
 
-        /* ===== MOBILE: 2 columns ===== */
         @media (max-width: 768px) {
             header {
                 flex-direction: row;
@@ -676,6 +759,13 @@
                 height: 48px;
                 font-size: 20px;
             }
+            .bkash-number-row .number {
+                font-size: 15px;
+            }
+            .bkash-number-row .copy-btn {
+                font-size: 10px;
+                padding: 4px 12px;
+            }
         }
         @media (max-width: 420px) {
             .grid {
@@ -715,6 +805,14 @@
                 font-size: 10px;
                 padding: 4px 10px;
             }
+            .bkash-number-row {
+                flex-wrap: wrap;
+                gap: 6px;
+                justify-content: center;
+            }
+            .bkash-number-row .number {
+                font-size: 14px;
+            }
         }
     </style>
 </head>
@@ -739,14 +837,12 @@
     <div class="hero">
         <div class="hero-inner">
             <div class="hero-text">
-                <!-- BADGE + PRICE HIGHLIGHT -->
                 <div class="badge-group">
                     <span class="badge"><i class="fa-solid fa-fire"></i> All-in-One Access</span>
                     <span class="price-tag"><small>BDT</small> 299 <small style="font-size:14px; opacity:0.7;">/ lifetime</small></span>
                 </div>
                 <h2>1000+ Premium <span>Courses Bundle</span></h2>
                 <p>AI, Automation, YouTube, Editing, Marketing, Cyber Security & more — all in one place.</p>
-                <!-- 🔥 FULL ACCESS NOTICE -->
                 <div class="full-access-notice">
                     <i class="fa-solid fa-circle-check"></i> যেকোনো ১টি কোর্সে এনরোল করলেই সবগুলো কোর্সের অ্যাক্সেস পাবেন
                 </div>
@@ -766,27 +862,49 @@
     <!-- GRID -->
     <div class="grid" id="courseGrid"></div>
 
-    <!-- MODAL -->
+    <!-- ===== MODAL with Bkash Send Money ===== -->
     <div class="modal-overlay" id="enrollModal">
         <div class="modal-box">
             <button class="modal-close" onclick="closeModal()">&times;</button>
             <h3>⚡ Enroll Now</h3>
             <div class="course-name" id="modalCourseTitle">Course Name</div>
             <strong class="price-highlight">💰 Only 299 BDT</strong>
-            <!-- 🔥 MODAL ACCESS NOTICE -->
             <div class="modal-access-notice">
                 <i class="fa-solid fa-circle-check"></i>
                 <span>এনরোল করলেই <strong>সব 1000+ কোর্সের</strong> অ্যাক্সেস পাবেন!</span>
             </div>
+
+            <!-- ===== Bkash Send Money ===== -->
+            <div class="bkash-box">
+                <div class="bkash-header">
+                    <div class="bkash-logo"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="bkash-header-text">
+                        bKash Send Money
+                        <small>নিচের নাম্বারে ২৯৯ টাকা পাঠান</small>
+                    </div>
+                </div>
+                <div class="bkash-number-row">
+                    <span class="number" id="bkashNumberDisplay">01996-360822</span>
+                    <button class="copy-btn" id="copyBkashBtn" onclick="copyBkashNumber()">
+                        <i class="fa-regular fa-copy"></i> কপি
+                    </button>
+                </div>
+                <div class="bkash-amount">
+                    <span><i class="fa-regular fa-circle-check" style="color: var(--accent);"></i> Amount</span>
+                    <span class="amt">২৯৯ টাকা</span>
+                </div>
+            </div>
+
             <form onsubmit="handleEnrollment(event)">
+                <!-- 3 fields: Full Name, bKash Number, Transaction ID -->
                 <div class="form-group">
-                    <input type="text" id="uName" placeholder="Your Full Name" required>
+                    <input type="text" id="uName" placeholder="আপনার পুরো নাম" required>
                 </div>
                 <div class="form-group">
-                    <input type="tel" id="uPhone" placeholder="Phone Number" required>
+                    <input type="tel" id="uPhone" placeholder="আপনার bKash নম্বর" required>
                 </div>
                 <div class="form-group">
-                    <input type="text" id="uAddress" placeholder="Your Address" required>
+                    <input type="text" id="uTransaction" placeholder="bKash Transaction ID" required>
                 </div>
                 <button type="submit" class="submit-wa">
                     <i class="fa-brands fa-whatsapp"></i> Submit via WhatsApp
@@ -812,8 +930,9 @@
 
     <script>
         // ========== CONFIG ==========
-        const WA_NUMBER = "8801996360822";
+        const WA_NUMBER = "8801571504384";
         const MSGR_LINK = "https://m.me/1051901344679468";
+        const BKASH_NUMBER = "01996360822";
 
         // ========== COURSE DATA ==========
         const courseData = [
@@ -919,7 +1038,34 @@
             });
         }
 
-        // ========== OPEN MODAL (from image, button, or hero) ==========
+        // ========== COPY BKASH NUMBER ==========
+        function copyBkashNumber() {
+            const num = BKASH_NUMBER;
+            const btn = document.getElementById('copyBkashBtn');
+            navigator.clipboard.writeText(num).then(() => {
+                btn.innerHTML = '<i class="fa-regular fa-check"></i> কপি!';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fa-regular fa-copy"></i> কপি';
+                    btn.classList.remove('copied');
+                }, 2000);
+            }).catch(() => {
+                const temp = document.createElement('input');
+                temp.value = num;
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand('copy');
+                document.body.removeChild(temp);
+                btn.innerHTML = '<i class="fa-regular fa-check"></i> কপি!';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fa-regular fa-copy"></i> কপি';
+                    btn.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        // ========== OPEN MODAL ==========
         function openModal(title) {
             currentModalCourse = title || "Premium Course Bundle";
             document.getElementById('modalCourseTitle').innerText = currentModalCourse;
@@ -941,21 +1087,27 @@
             e.preventDefault();
             const name = document.getElementById('uName').value.trim();
             const phone = document.getElementById('uPhone').value.trim();
-            const address = document.getElementById('uAddress').value.trim();
+            const transaction = document.getElementById('uTransaction').value.trim();
 
-            if (!name || !phone || !address) {
-                alert('Please fill in all fields.');
+            if (!name || !phone || !transaction) {
+                alert('দয়া করে সব তথ্য পূরণ করুন');
+                return;
+            }
+
+            if (transaction.length < 4) {
+                alert('সঠিক bKash Transaction ID দিন');
                 return;
             }
 
             const text =
-                `Hi, I want to enroll in a course!%0A%0A📚 Course: ${currentModalCourse}%0A👤 Name: ${name}%0A📞 Phone: ${phone}%0A📍 Address: ${address}`;
+                `Hi, I want to enroll!%0A%0A📚 Course: ${currentModalCourse}%0A👤 Name: ${name}%0A📞 bKash Number: ${phone}%0A🧾 Transaction ID: ${transaction}%0A💰 Amount: 299 BDT`;
+
             window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, '_blank');
             closeModal();
-            // Reset form
+
             document.getElementById('uName').value = '';
             document.getElementById('uPhone').value = '';
-            document.getElementById('uAddress').value = '';
+            document.getElementById('uTransaction').value = '';
         }
 
         // ========== SEARCH ==========
@@ -973,17 +1125,14 @@
             document.getElementById('msSupportLink').href = MSGR_LINK;
         }
 
-        // ========== CLOSE MODAL ON OVERLAY CLICK ==========
         document.getElementById('enrollModal').addEventListener('click', function(e) {
             if (e.target === this) closeModal();
         });
 
-        // ========== ESC KEY TO CLOSE ==========
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') closeModal();
         });
 
-        // ========== INIT ==========
         renderCourses(courses);
     </script>
 </body>
